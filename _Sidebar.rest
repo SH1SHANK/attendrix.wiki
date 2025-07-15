@@ -6,13 +6,6 @@ Attendrix Documentation
    :depth: 2
    :backlinks: none
 
-Introduction
-------------
-
-- `Overview <Home>`_
-- `Vision & Mission <Home#vision--mission>`_
-- `Key Features <Home#key-features>`_
-
 Getting Started
 ---------------
 
