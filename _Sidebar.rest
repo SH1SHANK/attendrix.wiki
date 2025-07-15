@@ -17,9 +17,7 @@ Getting Started
 Calendar Sync
 -------------
 
-- `Subscribe to Calendar (Google & iCal) <Google-Calendar-Sync-–-Subscribe-&-System-Architecture>`_
-- `Supported Devices <Supported-Devices>`_
-- `Class Sync Lifecycle <Class-Sync-Lifecycle>`_
+- `Subscribe to Calendar (Google & iCal) <Google-Calendar-Sync>`_
 - `Troubleshooting Sync Issues <Troubleshooting-Google-Calendar>`_
 
 System Architecture
