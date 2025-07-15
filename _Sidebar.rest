@@ -1,0 +1,96 @@
+Attendrix Documentation
+========================
+
+.. contents::
+   :local:
+   :depth: 2
+   :backlinks: none
+
+Introduction
+------------
+
+- `Overview <Home>`_
+- `Vision & Mission <Home#vision--mission>`_
+- `Key Features <Home#key-features>`_
+
+Getting Started
+---------------
+
+- `Installing the App <Installing-the-App>`_
+- `Web Version Access <Web-Version-Access>`_
+- `First-Time Setup <First-Time-Setup>`_
+- `Account & Login <Account-&-Login>`_
+
+Calendar Sync
+-------------
+
+- `Subscribe to Calendar (Google & iCal) <Google-Calendar-Sync-–-Subscribe-&-System-Architecture>`_
+- `Supported Devices <Supported-Devices>`_
+- `Class Sync Lifecycle <Class-Sync-Lifecycle>`_
+- `Troubleshooting Sync Issues <Troubleshooting-Google-Calendar>`_
+
+System Architecture
+-------------------
+
+- `Supabase Data Schema <Supabase-Architecture>`_
+- `Firebase Auth Logic <Authentication-&-Security>`_
+- `Role-Based Access <Role-Based-Access>`_
+- `Edge Functions Overview <Edge-Functions-&-Endpoints>`_
+- `BuildShip Integration <BuildShip-Action-Flows>`_
+- `Zapier Webhooks <Zapier-Flows>`_
+
+Amplix System
+-------------
+
+- `Amplix Point System <Amplix-Engine-&-Points-System>`_
+- `Streaks, Challenges, and Rewards <Amplix-Challenges>`_
+- `Anti-Cheat Enforcement <Amplix-Anti-Cheat>`_
+- `Amplix FAQ <Amplix-FAQ>`_
+
+AI & Study Tools
+----------------
+
+- `Study Material Uploads <Study-Material-System>`_
+- `AI PDF Question Answering <StudyBot-Question-Answering>`_
+- `Offline Mode <Offline-Mode>`_
+
+Admin Access
+------------
+
+- `Requesting Admin Access <Admin-Access-&-Approval-Guide>`_
+- `Email-Based Verification <Email-Code-Approval>`_
+- `Admin Tools & Dashboard <Admin-Panel-Overview>`_
+
+Developer Documentation
+-----------------------
+
+- `Supabase Schema & Tables <Supabase-Architecture>`_
+- `RPCs & Edge Functions <Edge-Functions-&-Endpoints>`_
+- `BuildShip + Google Calendar API <BuildShip-Action-Flows>`_
+- `Calendar EventID Management <Calendar-EventID-Management>`_
+- `Secure FlutterFlow Actions <FlutterFlow-Custom-Actions>`_
+
+Analytics & Reports
+-------------------
+
+- `User Attendance Trends <Dashboard-Reports>`_
+- `Class Reports <Class-Reports>`_
+- `Amplix Leaderboard <Leaderboard-UI>`_
+- `Exporting Logs <Export-Options>`_
+
+Support & Legal
+---------------
+
+- `FAQ & Troubleshooting <FAQ>`_
+- `Contribution Guidelines <Contribution-Guidelines>`_
+- `Privacy Policy <https://attendrix.site/privacy>`_
+- `Terms & Conditions <https://attendrix.site/terms>`_
+- `License <License>`_
+
+Resources
+---------
+
+- `Official Site <https://attendrix.site>`_
+- `GitHub Repository <https://github.com/sh1shank/attendrix>`_
+- `Email Support <mailto:admin@attendrix.site>`_
+
