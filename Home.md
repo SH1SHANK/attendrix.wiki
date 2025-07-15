@@ -3,89 +3,51 @@ _Reimagine Attendance. Reclaim Control._
 
 ---
 
-**Attendrix** simplifies attendance tracking and academics — powered by FlutterFlow, Supabase & intelligent automation.
-It is a comprehensive academic assistant that transforms how students manage their attendance, coursework, and academic life.
+## What is Attendrix?
 
-Built using:
-- ⚙️ FlutterFlow (Frontend)
-- 🧠 Supabase (Backend: Central Database, Cloud Functions)
-- 🔐 Firebase (Authentication + Academic Resourse Management & Storage)
-- 🔄 BuildShip (Automations + Google Calendar Integration)
-- 🏭 Zapier (Automations, Cron Jobs, Attendance Analytics)
-__
----
+Attendrix is a next‑generation academic companion designed for NIT Calicut students, and growing. It combines **smart attendance**, **calendar sync**, **gamification**, and **study resources** to help users stay organised, rewarded, and in control.
 
-## 🚀 What You Can Do with Attendrix
-
-- 📅 **View your real-time class schedule** — including electives, labs, and upcoming classes
-- 🔁 **Sync class events to your calendar** (Google Calendar, iCal) with a single tap
-- 🧠 **Receive smart reminders**, auto-cancellations, and alerts based on your semester/branch
-- 🎯 **Earn Amplix points**, build streaks, and complete weekly/monthly challenges
-- 📚 **Log grades, take notes, and access study materials**
-- 🔍 **Search for study material** using AI-powered Q&A system *(coming soon!)*
+Built on:
+- **Flutter v3.32.4** 
+- **FlutterFlow** (Visual Development Environment)
+- **Supabase** + **Firebase** (PostgreSQL Database and Cloud-Functions)
+- **BuildShip** & **Zapier** (Automated workflows, Calendar integration)
 
 ---
 
-## 🧭 Getting Started
+## 🧭 Explore the Wiki
 
-> New to Attendrix? Start with these:
+### ⚡ Quick Start
+- 📌 [Getting Started](./Getting-Started) – Set up your account, choose courses, and explore core features.
+- 📆 [Calendar Sync](./Calendar-Sync) – Learn how to subscribe your class schedule to Google Calendar or Apple iCal.
 
-- 📆 [Subscribe to Your Class Calendar](./Google-Calendar-Sync-–-Subscribe-&-System-Architecture)
-- 🧠 [How Calendar Sync Works (Supabase + BuildShip)](./Google-Calendar-Sync-–-Subscribe-&-System-Architecture)
-- 🎮 [Amplix Engine – Scoring, Streaks, Challenges](./Amplix-Engine-&-Points-System)
-- 🔐 [Admin Access & Approval Flow](./Admin-Access-&-Approval-Guide)
+### 🔑 Access Control
+- 🔐 [Admin Access Guide](./Admin-Access) – Request admin privileges and manage moderation tools.
 
----
+### 🎮 Gamification
+- 🏅 [Amplix System](./Amplix-System) – Discover how Amplix points, streaks, and challenges make attendance fun and rewarding.
 
-## ⚙️ Developer Docs & Architecture
-
-> For contributors and developers maintaining or extending the system.
-
-- 🧱 [Supabase Schema & Table Relations](./Supabase-Architecture)
-- 🔌 [Edge Functions & Event-Driven Sync](./Edge-Functions-&-Endpoints)
-- 🛠 [BuildShip Action Flow Logic](./BuildShip-Action-Flows)
-- 🔑 [Firebase Auth & Security Rules](./Authentication-&-Security)
-- 🧪 [Amplix Reward System](./Amplix-Engine-&-Points-System)
-- ✨ [Challenges System](./Challenges-System)
+### 🛠 Developer Resources
+- 🧱 [System Architecture & Data Flow](./System-Architecture) – Deep dive into Supabase schemas, Edge Functions, and backend workflows.
+- 🔄 [Calendar Sync Architecture](./Calendar-Sync#system-architecture) – Behind the scenes of the BuildShip and Edge Function integration.
+- 📚 [Amplix Technical Notes](./Amplix-System#technical-details) – Learn the calculation logic and anti-cheat mechanisms.
+- 🔧 [Admin & Role-Based Auth](./Admin-Access#security) – Implementation of role-based security and approval flows.
 
 ---
 
-## 🗺️ Project Roadmap
-
-> Track what we're building next.
-- Currently working towards finalising the stable version of Attendrix v1.0.0.
-
-> View the [GitHub Project Board](https://github.com/sh1shank/attendrix) for detailed milestones.
+## 💡 More to Explore
+- 📝 [FAQ & Troubleshooting](./FAQ) – Common questions and quick fixes.
+- 🤝 [Contributing Guide](./Contribution-Guidelines) – How to support the project and improve documentation.
+- 📄 [Privacy & Terms](./Privacy-and-Terms) – Legal details and user rights.
 
 ---
 
-## 🧯 Troubleshooting & FAQs
-
-- ❓ [Calendar Not Syncing?](./Troubleshooting-Google-Calendar)
-- 🤔 [Why Did I Lose Amplix Points?](./Amplix-FAQ)
-- ⚠️ [Issues with Admin Login or Code](./Admin-Access-&-Approval-Guide)
-
----
-
-## 🧩 Contribute to Attendrix
-
-We welcome contributions from the community!
-
-- Report bugs or feature requests → [GitHub Issues](https://github.com/sh1shank/attendrix/issues)
-- Review our [Contribution Guide](./Contribution-Guidelines)
-- Discuss with the team → 📧 `admin@attendrix.site`
+## 📬 Stay Connected
+- **Official Website:** [attendrix.site](https://attendrix.site)
+- **GitHub Repo:** [github.com/sh1shank/attendrix](https://github.com/sh1shank/attendrix)
+- **Contact:** 📧 [admin@attendrix.site](mailto:admin@attendrix.site)
 
 ---
 
-## 🔗 Resources & References
+> _“Empowering students with automation, engagement, and clarity—one class at a time.”_
 
-- [Attendrix Official Website](https://attendrix.site)
-- [Flutterflow Documentation](https://docs.flutterflow.io)
-- [Supabase Documentation](https://supabase.com/docs)
-- [BuildShip Documentation](https://www.buildship.com/docs)
-- [Google Calendar API](https://developers.google.com/calendar/api)
-- [Zapier Webhooks](https://platform.zapier.com/docs/triggers/webhooks)
-
----
-
-> Made with 💜 by Students of NITC_
